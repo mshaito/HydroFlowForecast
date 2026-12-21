@@ -1,0 +1,22 @@
+{
+  "selected_time_series": "0f5a74bdb34c4d7ea329e10e572fe328",
+  "available_time_series": 1,
+  "unit": "ft^3/s",
+  "nonapproved_daily_records": 0,
+  "source": "USGS daily mean streamflow",
+  "station": "USGS-08057000",
+  "parameter_code": "00060",
+  "statistic_id": "00003",
+  "source_url": "https://api.waterdata.usgs.gov/docs/ogcapi/",
+  "aggregation": "Arithmetic mean of daily values",
+  "negative_records": 0,
+  "nonnegative_filter": true,
+  "monthly_coverage_threshold": 1.0,
+  "retrieved_at_utc": "2026-12-21T04:13:07.677908+00:00",
+  "requested_start": "2015-01-01",
+  "requested_end": "2024-12-31",
+  "station_name": "Trinity Rv at Dallas, TX",
+  "raw_daily_rows": 3653,
+  "observed_months": 120,
+  "note": "Archived sample of USGS daily mean observations; may differ from later API revisions."
+}
